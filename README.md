@@ -22,7 +22,7 @@ Everything here is practice work. I tested public demo websites that are open fo
 
 ## Tools I used
 
-Chrome and Chrome DevTools to read the page, the console, the network requests and local storage. Postman to send requests and write tests inside the collection. Git and GitHub to publish this. Markdown to write the cases and the reports.
+Chrome and Chrome DevTools to read the page, the console, the network requests and local storage. Postman to send requests and write tests inside the collection. Git and GitHub to publish this. Markdown to write the cases and the reports. Playwright with Node.js to write and run the automated tests in `automation/`. 
 
 Tools I also work with: Jira, SQL, JavaScript, HTML and CSS.
 
