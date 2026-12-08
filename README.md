@@ -11,9 +11,9 @@ Everything here is practice work. I tested public demo websites that are open fo
 | Folder | What is inside |
 | --- | --- |
 | `test-cases/` | 25 test cases in three suites: sign up and login, product list and cart, checkout |
-| `bug-reports/` | 6 bug reports in Jira style, from the bugs I found while running the test cases |
+| `bug-reports/` | 6 bug reports in Jira style, from the bugs I found while running the test cases | 
 | `api-checks/` | A small Postman collection that checks public demo APIs, with tests written inside the requests |
-
+| `automation/` | A Playwright suite in JavaScript, 5 tests against saucedemo.com, including a reproduction of BUG-002 |
 ## Sites I tested
 
 - https://www.saucedemo.com - the Sauce Labs public demo shop, built for testing practice. I tested login, product list, sorting, cart and checkout there.
